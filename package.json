@@ -1,0 +1,22 @@
+{
+  "name": "pw-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "pageObjects-chrome": "npx playwright test usePageObjects.spec.ts --project=chromium --headed",
+    "pageObjects-firefox": "npx playwright test usePageObjects.spec.ts --project=firefox --headed",
+    "pageObjects-all": "npm run pageObjects-chrome && npm run pageObjects-firefox"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^24.7.0",
+    "dotenv": "^17.2.3"
+  }
+}
+
+
